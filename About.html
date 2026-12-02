@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <script src="project.js" defer></script>
+    <link rel="stylesheet" type="text/css" href="https://pixinvent.com/stack-responsive-bootstrap-4-admin-template/app-assets/css/bootstrap-extended.min.css">
+<link rel="stylesheet" type="text/css" href="https://pixinvent.com/stack-responsive-bootstrap-4-admin-template/app-assets/fonts/simple-line-icons/style.min.css">
+<link rel="stylesheet" type="text/css" href="https://pixinvent.com/stack-responsive-bootstrap-4-admin-template/app-assets/css/colors.min.css">
+<link rel="stylesheet" type="text/css" href="https://pixinvent.com/stack-responsive-bootstrap-4-admin-template/app-assets/css/bootstrap.min.css">
+<link href="https://fonts.googleapis.com/css?family=Montserrat&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+   <!-- nav -->
+
+
+<nav style="background-color: black" class="navbar navbar-expand-sm bg-1 fg-2">
+    <div class="container-fluid">
+
+        <img src="logo2.png" alt="" width="150px" height="100px">
+
+        <!-- MOBILE TOGGLE -->
+        <button class="mobile-toggle" onclick="toggleAuraMenu()">
+            ☰
+        </button>
+
+        <div class="nav1" id="auraMobileMenu">
+
+            <ul class="navbar-nav janu">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="About.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="Product.html">Products</a></li>
+                <li class="nav-item"><a class="nav-link" href="Service.html">Service</a></li>
+                <li class="nav-item"><a class="nav-link" href="Lookbook.html">Lookbook</a></li>
+                <li class="nav-item"><a class="nav-link" href="Offers.html">Offers</a></li>
+                <li class="nav-item"><a class="nav-link" href="Contact.html">Contact Us</a></li>
+            </ul>
+
+            <!-- MOBILE SHOP BUTTON INSIDE MENU -->
+            <!-- <button type="button"
+                class="shop-btn mobile-shop-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#auraPopup">
+                SHOP NOW
+            </button> -->
+            <!-- MOBILE SHOP BUTTON INSIDE MENU -->
+            <button type="button"
+                class="shop-btn mobile-shop-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#auraPopup">
+                SHOP NOW
+            </button>
+
+        </div>
+
+        <!-- DESKTOP SHOP BUTTON
+        <button type="button" class="shop-btn desktop-shop-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#auraPopup">
+            SHOP NOW
+        </button> -->
+<!-- DESKTOP SHOP BUTTON -->
+<button type="button"
+        class="shop-btn desktop-shop-btn"
+        data-bs-toggle="modal"
+        data-bs-target="#auraPopup">
+    SHOP NOW
+</button>
+    </div>
+</nav>
+<!-- popup -->
+
+<!-- AURA WEAR POPUP -->
+
+<div class="modal fade aura-modal"
+     id="auraPopup"
+     tabindex="-1"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content aura-modal-content">
+
+            <!-- HEADER -->
+
+            <div class="modal-header aura-modal-header">
+
+    <div>
+        <span class="aura-popup-label">
+            AURA WEAR / GET IN TOUCH
+        </span>
+
+        <button type="button"
+                class="aura-popup-close"
+                data-bs-dismiss="modal"
+                aria-label="Close">
+            &times;
+        </button>
+
+        <h2 class="aura-popup-title">
+            Let's Get <span>Started.</span>
+        </h2>
+    </div>
+
+</div>
+
+            <!-- FORM BODY -->
+
+            <div class="modal-body aura-modal-body">
+
+                <form action="#" method="post">
+
+                    <div class="aura-form-group">
+
+                        <label for="auraName">Name</label>
+
+                        <input type="text"
+                               id="auraName"
+                               name="name"
+                               placeholder="Enter your name"
+                               required>
+
+                    </div>
+
+
+                    <div class="aura-form-group">
+
+                        <label for="auraEmail">Email</label>
+
+                        <input type="email"
+                               id="auraEmail"
+                               name="email"
+                               placeholder="Enter your email"
+                               required>
+
+                    </div>
+
+
+                    <div class="aura-form-group">
+
+                        <label for="auraPhone">Phone</label>
+
+                        <input type="tel"
+                               id="auraPhone"
+                               name="phone"
+                               placeholder="Enter your phone number"
+                               pattern="[0-9]{10}"
+                               maxlength="10"
+                               required>
+
+                    </div>
+
+
+                    <div class="aura-form-group">
+
+                        <label for="auraMessage">Message</label>
+
+                        <textarea id="auraMessage"
+                                  name="message"
+                                  rows="3"
+                                  placeholder="Write your message..."
+                                  required></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="aura-submit-btn">
+                        SUBMIT DETAILS <span>→</span>
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- FOOTER -->
+
+            <div class="aura-modal-footer">
+
+                THANK YOU FOR CHOOSING AURA WEAR
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+<!-- bread -->
+ <section class="breadcrump-section">
+
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+
+            <li class="breadcrumb-item">
+                <a href="index.html">Home</a>
+            </li>
+
+            <li class="breadcrumb-divider">&gt;</li>
+
+            <li class="breadcrumb-item active">
+                about us
+            </li>
+
+        </ol>
+    </nav>
+
+</section>
+<!-- about us -->
+ 
+
+<main class="aw-main">
+  <section class="aw-hero">
+
+    <div class="aw-wrapper">
+      <div class="aw-visual">
+
+        <picture class="aw-first-pic">
+          <img src="au3.png" alt="Women's Fashion">
+        </picture>
+
+        <picture class="aw-second-pic">
+          <img src="au1.jpg" alt="Men's Fashion">
+        </picture>
+
+        <picture class="aw-third-pic">
+          <img src="au2.png" alt="Fashion Collection">
+        </picture>
+
+      </div>
+    </div>
+
+    <div class="aw-content">
+
+      <div id="aw-story1" class="aw-lockup aw-first-lockup">
+        <div>
+          <h3>Discover Your Style</h3>
+          <div class="aw-subhead">
+            Fashion That Speaks Your Personality.
+          </div>
+          <p>
+            Explore the latest fashion trends and discover
+            outfits that perfectly match your personality.
+            Express yourself with confidence and elegance.
+          </p>
+        </div>
+      </div>
+
+      <div id="aw-story2" class="aw-lockup aw-second-lockup">
+        <div>
+          <h3>Everyday Elegance</h3>
+          <div class="aw-subhead">
+            Comfort Meets Modern Fashion.
+          </div>
+          <p>
+            From casual outfits to stylish everyday essentials,
+            find the perfect combination of comfort and style
+            for every occasion.
+          </p>
+        </div>
+      </div>
+
+      <div id="aw-story3" class="aw-lockup aw-third-lockup">
+        <div>
+          <h3>Style Your Moments</h3>
+          <div class="aw-subhead">
+            Make Every Outfit Unforgettable.
+          </div>
+          <p>
+            Discover unique collections for men and women.
+            Create your own fashion statement and make
+            every moment stylish.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="aw-mobile-content">
+      <p class="aw-first-story">Discover Your Style</p>
+      <p class="aw-second-story">Everyday Elegance</p>
+      <p class="aw-third-story">Style Your Moments</p>
+    </div>
+
+  </section>
+
+  <div class="aw-pagination">
+    <div>
+      <a href="#aw-story1"></a>
+      <a href="#aw-story2"></a>
+      <a href="#aw-story3"></a>
+    </div>
+  </div>
+
+</main>
+
+
+<!-- target -->
+ 
+
+
+<div class="grey-bg container-fluid">
+  <section id="minimal-statistics">
+    <div class="row">
+      <div class="col-12 mt-3 mb-1">
+        <h4 style="text-align: center;" class="text-uppercase">WHY CUSTOMERS LOVE US</h4>
+        <p style="text-align: center;">Quality, style, and satisfaction in every detail.</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-xl-3 col-sm-6 col-12"> 
+        <div class="card">
+          <div class="card-content">
+            <div class="card-body">
+              <div class="media d-flex">
+                <div class="align-self-center">
+                  <img src="t1.png" alt="">
+                </div>
+                <div class="media-body text-right">
+                  <h3>250+</h3>
+                  <span>Fashion Products</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-xl-3 col-sm-6 col-12">
+        <div class="card">
+          <div class="card-content">
+            <div class="card-body">
+              <div class="media d-flex">
+                <div class="align-self-center">
+                  <img src="t2.png" alt="">
+                </div>
+                <div class="media-body text-right">
+                  <h3>20+</h3>
+                  <span>Collections</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-xl-3 col-sm-6 col-12">
+        <div class="card">
+          <div class="card-content">
+            <div class="card-body">
+              <div class="media d-flex">
+                <div class="align-self-center">
+                  <img src="t3.png" alt="">
+                </div>
+                <div class="media-body text-right">
+                  <h3>1,500+</h3>
+                  <span>Happy Customers</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-xl-3 col-sm-6 col-12">
+        <div class="card">
+          <div class="card-content">
+            <div class="card-body">
+              <div class="media d-flex">
+                <div class="align-self-center">
+                 <img src="t13.png" alt="">
+                </div>
+                <div class="media-body text-right">
+                  <h3>100%</h3>
+                  <span>Secure Payments</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <div class="row">
+      <div class="col-xl-3 col-sm-6 col-12">
+        <div class="card">
+          <div class="card-content">
+            <div class="card-body">
+              <div class="media d-flex">
+                <div class="media-body text-left">
+                  <h3 style="color: black;" >100%</h3>
+                  <span>Premium Quality</span>
+                </div>
+                <div class="align-self-center">
+                  <img src="t5.png" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-xl-3 col-sm-6 col-12">
+        <div class="card">
+          <div class="card-content">
+            <div class="card-body">
+              <div class="media d-flex">
+                <div class="media-body text-left">
+                  <h3 style="color: black;">24/7</h3>
+                  <span>Customer Support</span>
+                </div>
+                <div class="align-self-center">
+                  <img src="t6.png" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <div class="col-xl-3 col-sm-6 col-12">
+        <div class="card">
+          <div class="card-content">
+            <div class="card-body">
+              <div class="media d-flex">
+                <div class="media-body text-left">
+                  <h3 style="color: black;">100+</h3>
+                  <span>Latest Trends
+</span>
+                </div>
+                <div class="align-self-center">
+                  <img src="t7.png" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-xl-3 col-sm-6 col-12">
+        <div class="card">
+          <div class="card-content">
+            <div class="card-body">
+              <div class="media d-flex">
+                <div class="media-body text-left">
+                  <h3 style="color: black;">Easy </h3>
+                  <span>Easy Shopping</span>
+                </div>
+                <div class="align-self-center">
+                <img src="t8.png" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <div class="row">
+      <div class="col-xl-3 col-sm-6 col-12">
+        <div class="card">
+          <div class="card-content">
+            <div class="card-body">
+              <div class="media d-flex">
+                <div class="media-body text-left">
+                  <h3 style="color: black;">95%</h3>
+                  <span>Product Quality</span>
+                </div>
+                <div class="align-self-center">
+                  <img src="t9.png" alt="">
+                </div>
+              </div>
+              <div class="progress mt-1 mb-0" style="height: 7px; color: black;">
+                <div class="progress-bar bg-primary" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-xl-3 col-sm-6 col-12">
+        <div class="card">
+          <div class="card-content">
+            <div class="card-body">
+              <div class="media d-flex">
+                <div class="media-body text-left">
+                  <h3 style="color: black;" >90%</h3>
+                  <span>Style Satisfaction</span>
+                </div>
+                <div class="align-self-center">
+                  <img src="t10.png" alt="">
+                </div>
+              </div>
+              <div class="progress mt-1 mb-0" style="height: 7px;">
+                <div class="progress-bar bg-warning" role="progressbar" style="width: 35%" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <div class="col-xl-3 col-sm-6 col-12">
+        <div class="card">
+          <div class="card-content">
+            <div class="card-body">
+              <div class="media d-flex">
+                <div class="media-body text-left">
+                  <h3 style="color: black;">85%</h3>
+                  <span>Customer Satisfaction</span>
+                </div>
+                <div class="align-self-center">
+                  <img src="t11.png" alt="">
+                </div>
+              </div>
+              <div class="progress mt-1 mb-0" style="height: 7px;">
+                <div class="progress-bar bg-success" role="progressbar" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-xl-3 col-sm-6 col-12">
+        <div class="card">
+          <div class="card-content">
+            <div class="card-body">
+              <div class="media d-flex">
+                <div class="media-body text-left">
+                  <h3 style="color: black;">98%</h3>
+                  <span>Shopping Experience</span>
+                </div>
+                <div class="align-self-center">
+                  <img src="t12.png" alt="">
+                </div>
+              </div>
+              <div class="progress mt-1 mb-0" style="height: 7px;">
+                <div class="progress-bar bg-danger" role="progressbar" style="width: 40%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  
+</div>
+<!-- mission -->
+ 
+<!-- AURA WEAR VISION & MISSION -->
+
+<section class="awvm-section">
+
+    <div class="awvm-container">
+
+        <!-- Heading -->
+        <div class="awvm-heading">
+            <span class="awvm-subtitle">WHO WE ARE</span>
+
+            <h2>Our Vision & <span>Mission</span></h2>
+
+            <p>
+                More than fashion, it's about expressing who you are.
+                Discover what inspires everything we create.
+            </p>
+        </div>
+
+        <!-- Two Cards -->
+        <div class="awvm-cards">
+
+            <!-- Vision Card -->
+            <div class="awvm-card awvm-vision">
+
+                <div class="awvm-icon">
+                    <svg viewBox="0 0 64 64" fill="none">
+                        <path d="M5 32C12 20 21 14 32 14C43 14 52 20 59 32C52 44 43 50 32 50C21 50 12 44 5 32Z"
+                              stroke="currentColor" stroke-width="2"/>
+                        <circle cx="32" cy="32" r="11"
+                                stroke="currentColor" stroke-width="2"/>
+                        <circle cx="32" cy="32" r="4"
+                                fill="currentColor"/>
+                    </svg>
+                </div>
+
+                <span class="awvm-number">01 / OUR PURPOSE</span>
+
+                <h3>Our Vision</h3>
+
+                <p>
+                    To become a trusted fashion destination that inspires
+                    confidence, celebrates individuality and makes
+                    timeless style accessible to everyone.
+                </p>
+
+                <div class="awvm-card-line"></div>
+
+            </div>
+
+            <!-- Mission Card -->
+            <div class="awvm-card awvm-mission">
+
+                <div class="awvm-icon">
+                    <svg viewBox="0 0 64 64" fill="none">
+                        <path d="M32 7V57M7 32H57"
+                              stroke="currentColor"
+                              stroke-width="2"/>
+                        <circle cx="32" cy="32" r="23"
+                                stroke="currentColor"
+                                stroke-width="2"/>
+                        <circle cx="32" cy="32" r="12"
+                                stroke="currentColor"
+                                stroke-width="2"/>
+                        <circle cx="32" cy="32" r="4"
+                                fill="currentColor"/>
+                    </svg>
+                </div>
+
+                <span class="awvm-number">02 / WHAT WE DO</span>
+
+                <h3>Our Mission</h3>
+
+                <p>
+                    To bring together quality, comfort and contemporary
+                    designs while offering thoughtfully curated fashion
+                    for men, women and kids at affordable prices.
+                </p>
+
+                <div class="awvm-card-line"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- counter -->
+ 
+<!-- AURA WEAR COUNTER SECTION -->
+
+<section class="aura-counter-section">
+
+    <div class="aura-counter-container">
+
+        <!-- Heading -->
+        <div class="aura-counter-heading">
+
+            <span>OUR ACHIEVEMENTS</span>
+
+            <h2>Our Success in <i>Numbers</i></h2>
+
+            <p>
+                Every milestone reflects our passion for fashion,
+                dedication to quality and the trust of our customers.
+            </p>
+
+        </div>
+
+        <!-- Counter Cards -->
+        <div class="aura-counter-row">
+
+            <!-- Total Orders -->
+            <div class="aura-counter-column">
+                <div class="aura-counter-card">
+
+                    <h3>
+                        <span class="aura-count" data-target="436">08+</span>
+                    </h3>
+
+                    <h4>Years of Experience</h4>
+
+                    <p>Bringing timeless fashion and style to everyone.</p>
+
+                </div>
+            </div>
+
+            <!-- Fashion Styles -->
+            <div class="aura-counter-column">
+                <div class="aura-counter-card">
+
+                    <h3>
+                        <span class="aura-count" data-target="120">436+</span>
+                    </h3>
+
+                    <h4>Total Orders</h4>
+
+                    <p>Delivering fashion and style with every order.</p>
+
+                </div>
+            </div>
+
+            <!-- Happy Customers -->
+            <div class="aura-counter-column">
+                <div class="aura-counter-card">
+
+                    <h3>
+                        <span class="aura-count" data-target="500">150+</span>
+                    </h3>
+
+                    <h4>Unique Designs</h4>
+
+                    <p>Carefully selected designs for every personality.</p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- footer -->
+  <div class="pg-footer">
+    <footer class="footer">
+
+        <!-- TOP WAVE -->
+        <svg class="footer-wave-svg"
+             xmlns="http://www.w3.org/2000/svg"
+             viewBox="0 0 1200 100"
+             preserveAspectRatio="none">
+            <path class="footer-wave-path"
+                d="M851.8,100c125,0,288.3-45,348.2-64V0H0v44c3.7-1,7.3-1.9,11-2.9C80.7,22,151.7,10.8,223.5,6.3C276.7,2.9,330,4,383,9.8 c52.2,5.7,103.3,16.2,153.4,32.8C623.9,71.3,726.8,100,851.8,100z">
+            </path>
+        </svg>
+
+        <!-- FOUR COLUMN CONTENT -->
+        <div class="footer-content">
+
+            <div class="footer-content-column footer-about">
+
+    <div class="footer-logo">
+        <a class="footer-logo-link" href="#">
+            <img src="logo2.png" alt="Aura Wear"
+                 width="150" height="100">
+        </a>
+    </div>
+
+    <p class="footer-description">
+        Discover your style with Aura Wear.
+        Explore our exclusive fashion collections
+        designed to bring together comfort,
+        confidence and timeless elegance.
+    </p>
+
+</div>
+            
+
+            <!-- QUICK LINKS -->
+            <div class="footer-content-column footer-links">
+
+                <div class="footer-menu">
+                    <h2 class="footer-menu-name">QUICK LINKS</h2>
+
+                    <ul class="footer-menu-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        
+                        <li><a href="product.html">Products</a></li>
+                        <li><a href="Service.html">Service</a></li>
+                        <li><a href="lookbook.html">Lookbook</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- ADDRESS -->
+            <div class="footer-content-column footer-address">
+
+                <div class="footer-menu">
+                    <h2 class="footer-menu-name">OUR ADDRESS</h2>
+
+                    <ul class="footer-menu-list">
+
+                        <li>
+                            <img src="map ic.png" alt="" height="20px" width="20px">
+                            <span> Chennai, India</span>
+                        </li>
+
+                        <li>
+                            <img src="phone.png" alt="" height="20px" width="20px">
+                            <a href="tel:+919876543210">
+                                +91 98765 43210
+                            </a>
+                        </li>
+
+                        <li>
+                            <img style="margin-right: -7px;" src="email ic.png" alt="" height="30px" width="30px">
+                            <a href="mailto:aurawear@gmail.com">
+                                aurawear06@gmail.com
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- LOCATION -->
+            <div class="footer-content-column footer-location">
+
+                <div class="footer-menu">
+                    <h2 class="footer-menu-name">OUR LOCATION</h2>
+
+                    <p class="footer-location-text">
+                        Visit us and explore your favourite styles.
+                    </p>
+
+                    <div class="footer-map">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Chennai&t=&z=12&ie=UTF8&iwloc=&output=embed"
+                            loading="lazy"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- SOCIAL ICONS ABOVE COPYRIGHT -->
+        <div class="footer-social-area">
+
+            <div class="footer-social-links">
+
+                <svg class="footer-social-amoeba-svg"
+                     xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 236 54">
+
+                    <path class="footer-social-amoeba-path"
+                        d="M223.06,43.32c-.77-7.2,1.87-28.47-20-32.53C187.78,8,180.41,18,178.32,20.7s-5.63,10.1-4.07,16.7-.13,15.23-4.06,15.91-8.75-2.9-6.89-7S167.41,36,167.15,33a18.93,18.93,0,0,0-2.64-8.53c-3.44-5.5-8-11.19-19.12-11.19a21.64,21.64,0,0,0-18.31,9.18c-2.08,2.7-5.66,9.6-4.07,16.69s.64,14.32-6.11,13.9S108.35,46.5,112,36.54s-1.89-21.24-4-23.94S96.34,0,85.23,0,57.46,8.84,56.49,24.56s6.92,20.79,7,24.59c.07,2.75-6.43,4.16-12.92,2.38s-4-10.75-3.46-12.38c1.85-6.6-2-14-4.08-16.69a21.62,21.62,0,0,0-18.3-9.18C13.62,13.28,9.06,19,5.62,24.47A18.81,18.81,0,0,0,3,33a21.85,21.85,0,0,0,1.58,9.08A16.58,16.58,0,0,1,5.64,47,6.75,6.75,0,0,1,0,54H236C235.47,54,223.83,50.52,223.06,43.32Z">
+                    </path>
+                </svg>
+
+                 <a  class="footer-social-link footer-instagram"  href="https://wa.me/919876543210" target="_blank" class="whatsapp-icon">
+    <img  style="margin-right: 35px; margin-top: 12px;"  src="fi1.png" alt="">
+</a>
+
+                <a class="footer-social-link footer-facebook"
+                   href="#" aria-label="Facebook">
+                    <img style="margin-right: 15px; margin-top: 15px;" src="fi2.png" alt="">
+                </a>
+
+                <a class="footer-social-link footer-pinterest"
+                   href="#" aria-label="Pinterest">
+                    <img style="margin-top: 20px;" src="fi3.png" alt="">
+                </a>
+
+                <a class="footer-social-link footer-youtube"
+                   href="#" aria-label="YouTube">
+                    <img style="margin-top: 20px; margin-left: 10px;" src="fi4.png" alt="">
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="footer-copyright">
+            <div class="footer-copyright-wrapper">
+                <p class="footer-copyright-text">
+                     ©  All Rights Reserved by Aura Wear 2026.
+                </p>
+            </div>
+        </div>
+
+    </footer>
+</div>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+   
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> 
+</body>
+</html>

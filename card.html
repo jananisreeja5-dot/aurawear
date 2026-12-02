@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | Aura Wear</title>
+  <link rel="stylesheet" href="card.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="project.js"></script>
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+  <!-- Google Fonts: Playfair Display (headings) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+  />
+
+  <!-- Checkout stylesheet -->
+  <link rel="stylesheet" href="checkout.css" />
+</head>
+<body>
+<!-- nav -->
+
+
+<nav style="background-color: black" class="navbar navbar-expand-sm bg-1 fg-2">
+    <div class="container-fluid">
+
+        <img src="logo2.png" alt="" width="150px" height="100px">
+
+        <!-- MOBILE TOGGLE -->
+        <button class="mobile-toggle" onclick="toggleAuraMenu()">
+            ☰
+        </button>
+
+        <div class="nav1" id="auraMobileMenu">
+
+            <ul class="navbar-nav janu">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="About.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="Product.html">Products</a></li>
+                <li class="nav-item"><a class="nav-link" href="Service.html">Service</a></li>
+                <li class="nav-item"><a class="nav-link" href="Lookbook.html">Lookbook</a></li>
+                <li class="nav-item"><a class="nav-link" href="Offers.html">Offers</a></li>
+                <li class="nav-item"><a class="nav-link" href="Contact.html">Contact Us</a></li>
+            </ul>
+
+            <!-- MOBILE SHOP BUTTON INSIDE MENU -->
+            <!-- <button type="button"
+                class="shop-btn mobile-shop-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#auraPopup">
+                SHOP NOW
+            </button> -->
+            <!-- MOBILE SHOP BUTTON INSIDE MENU -->
+            <button type="button"
+                class="shop-btn mobile-shop-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#auraPopup">
+                SHOP NOW
+            </button>
+
+        </div>
+
+        <!-- DESKTOP SHOP BUTTON
+        <button type="button" class="shop-btn desktop-shop-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#auraPopup">
+            SHOP NOW
+        </button> -->
+<!-- DESKTOP SHOP BUTTON -->
+<button type="button"
+        class="shop-btn desktop-shop-btn"
+        data-bs-toggle="modal"
+        data-bs-target="#auraPopup">
+    SHOP NOW
+</button>
+    </div>
+</nav>
+  <!-- popup -->
+
+<!-- AURA WEAR POPUP -->
+
+<div class="modal fade aura-modal"
+     id="auraPopup"
+     tabindex="-1"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content aura-modal-content">
+
+            <!-- HEADER -->
+
+            <div class="modal-header aura-modal-header">
+
+                <div>
+                    <span class="aura-popup-label">
+                        AURA WEAR / GET IN TOUCH
+                    </span> <button type="button"
+        class="aura-popup-close"
+        data-bs-dismiss="modal"
+        aria-label="Close">
+    &times;
+</button>
+
+                    <h2 class="aura-popup-title">
+                        Let's Get <span>Started.</span>
+                    </h2>
+
+                    <!-- <p class="aura-popup-description">
+                        Share your details and explore your perfect style with us.
+                    </p> -->
+                </div>
+
+              
+            </div>
+
+
+            <!-- FORM BODY -->
+
+            <div class="modal-body aura-modal-body">
+
+                <form action="#" method="post">
+
+                    <div class="aura-form-group">
+
+                        <label for="auraName">Name</label>
+
+                        <input type="text"
+                               id="auraName"
+                               name="name"
+                               placeholder="Enter your name"
+                               required>
+
+                    </div>
+
+
+                    <div class="aura-form-group">
+
+                        <label for="auraEmail">Email</label>
+
+                        <input type="email"
+                               id="auraEmail"
+                               name="email"
+                               placeholder="Enter your email"
+                               required>
+
+                    </div>
+
+
+                    <div class="aura-form-group">
+
+                        <label for="auraPhone">Phone</label>
+
+                        <input type="tel"
+                               id="auraPhone"
+                               name="phone"
+                               placeholder="Enter your phone number"
+                               pattern="[0-9]{10}"
+                               maxlength="10"
+                               required>
+
+                    </div>
+
+
+                    <div class="aura-form-group">
+
+                        <label for="auraMessage">Message</label>
+
+                        <textarea id="auraMessage"
+                                  name="message"
+                                  rows="3"
+                                  placeholder="Write your message..."
+                                  required></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="aura-submit-btn">
+                        SUBMIT DETAILS <span>→</span>
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- FOOTER -->
+
+            <div class="aura-modal-footer">
+
+                THANK YOU FOR CHOOSING AURA WEAR
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+  <!-- ============ PAGE TITLE ============ -->
+  <section class="page-title-section">
+    <div class="container">
+      <h2 class="page-title">Complete Your Order</h2>
+      <p class="page-subtitle">Review your selection and enter delivery details</p>
+    </div>
+  </section>
+
+  <!-- ============ MAIN CHECKOUT ============ -->
+  <main class="checkout-main">
+    <div class="container checkout-grid">
+
+      <!-- LEFT: Product Summary -->
+      <section class="product-summary">
+        <div class="summary-label">
+          <i class="fas fa-tag"></i>
+          <span>Your Selection</span>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image-wrap">
+            <img id="productImage" src="" alt="Selected dress" />
+            <div class="image-badge">Selected</div>
+          </div>
+
+          <div class="product-info">
+            <span class="product-category" id="productCategory">Dress</span>
+            <h3 class="product-name" id="productName">Product Name</h3>
+
+            <div class="product-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span class="rating-text">4.8 (320 reviews)</span>
+            </div>
+
+            <div class="product-price-row">
+              <span class="product-price" id="productPrice">$0.00</span>
+              <span class="product-unit">/ piece</span>
+            </div>
+
+            <p class="product-details" id="productDetails">
+              Product description will appear here.
+            </p>
+
+            <ul class="product-features">
+              <li><i class="fas fa-check"></i> Premium quality fabric</li>
+              <li><i class="fas fa-check"></i> Tailored fit guarantee</li>
+              <li><i class="fas fa-check"></i> Free shipping over $100</li>
+              <li><i class="fas fa-check"></i> 7-day easy returns</li>
+            </ul>
+
+            <div class="product-meta">
+              <div class="meta-item">
+                <i class="fas fa-truck"></i>
+                <span>Ships in 24 hrs</span>
+              </div>
+              <div class="meta-item">
+                <i class="fas fa-undo"></i>
+                <span>Easy Returns</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT: Order Form -->
+      <section class="order-form-wrap">
+        <div class="form-header">
+          <h3 class="form-heading">Delivery &amp; Payment Details</h3>
+          <span class="form-step">Step 1 of 1</span>
+        </div>
+
+        <form id="orderForm" class="order-form" novalidate>
+
+          <!-- First / Last name -->
+          <div class="form-row two-cols">
+            <div class="form-group">
+              <label for="firstName">First Name <span class="required">*</span></label>
+              <input type="text" id="firstName" name="firstName" placeholder="John" autocomplete="given-name" required />
+              <span class="error-msg" id="firstNameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name <span class="required">*</span></label>
+              <input type="text" id="lastName" name="lastName" placeholder="Doe" autocomplete="family-name" required />
+              <span class="error-msg" id="lastNameError"></span>
+            </div>
+          </div>
+
+          <!-- Email / Phone -->
+          <div class="form-row two-cols">
+            <div class="form-group">
+              <label for="email">Email Address <span class="required">*</span></label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" autocomplete="email" required />
+              <span class="error-msg" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number <span class="required">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel" required />
+              <span class="error-msg" id="phoneError"></span>
+            </div>
+          </div>
+
+          <!-- Country / State -->
+          <div class="form-row two-cols">
+            <div class="form-group">
+              <label for="country">Country <span class="required">*</span></label>
+              <select id="country" name="country" required>
+                <option value="">Select Country</option>
+                <option value="India">India</option>
+                <option value="United States">United States</option>
+                <option value="United Kingdom">United Kingdom</option>
+                <option value="Australia">Australia</option>
+                <option value="Canada">Canada</option>
+                <option value="United Arab Emirates">United Arab Emirates</option>
+                <option value="Singapore">Singapore</option>
+                <option value="Other">Other</option>
+              </select>
+              <span class="error-msg" id="countryError"></span>
+            </div>
+            <div class="form-group">
+              <label for="state">State <span class="required">*</span></label>
+              <input type="text" id="state" name="state" placeholder="Maharashtra" required />
+              <span class="error-msg" id="stateError"></span>
+            </div>
+          </div>
+
+          <!-- City / Pincode -->
+          <div class="form-row two-cols">
+            <div class="form-group">
+              <label for="city">City <span class="required">*</span></label>
+              <input type="text" id="city" name="city" placeholder="Mumbai" required />
+              <span class="error-msg" id="cityError"></span>
+            </div>
+            <div class="form-group">
+              <label for="pincode">Pincode <span class="required">*</span></label>
+              <input type="text" id="pincode" name="pincode" placeholder="400001" required />
+              <span class="error-msg" id="pincodeError"></span>
+            </div>
+          </div>
+
+          <!-- Full Address -->
+          <div class="form-group">
+            <label for="address">Full Address <span class="required">*</span></label>
+            <textarea id="address" name="address" rows="3" placeholder="House no, Street, Area, Landmark" required></textarea>
+            <span class="error-msg" id="addressError"></span>
+          </div>
+
+          <!-- Size / Color -->
+          <div class="form-row two-cols">
+            <div class="form-group">
+              <label for="size">Dress Size <span class="required">*</span></label>
+              <select id="size" name="size" required>
+                <option value="">Select Size</option>
+                <option value="XS">XS</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="XXL">XXL</option>
+              </select>
+              <span class="error-msg" id="sizeError"></span>
+            </div>
+            <div class="form-group">
+              <label for="color">Dress Color <span class="required">*</span></label>
+              <input type="text" id="color" name="color" placeholder="Black / Red / Navy..." required />
+              <span class="error-msg" id="colorError"></span>
+            </div>
+          </div>
+
+          <!-- Quantity -->
+          <div class="form-group">
+            <label for="quantity">Quantity <span class="required">*</span></label>
+            <div class="quantity-control">
+              <button type="button" id="qtyMinus" class="qty-btn" aria-label="Decrease quantity">&minus;</button>
+              <input type="number" id="quantity" name="quantity" value="1" min="1" max="99" required />
+              <button type="button" id="qtyPlus" class="qty-btn" aria-label="Increase quantity">&plus;</button>
+            </div>
+            <span class="error-msg" id="quantityError"></span>
+          </div>
+
+          <!-- Payment Method -->
+          <div class="form-group">
+            <label class="label-block">Payment Method <span class="required">*</span></label>
+            <div class="payment-options">
+              <label class="payment-option">
+                <input type="radio" name="payment" value="Cash on Delivery" />
+                <span class="payment-card">
+                  <i class="fas fa-money-bill-wave"></i>
+                  <span class="payment-label">Cash on Delivery</span>
+                </span>
+              </label>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="UPI" />
+                <span class="payment-card">
+                  <i class="fas fa-mobile-alt"></i>
+                  <span class="payment-label">UPI</span>
+                </span>
+              </label>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="Debit/Credit Card" />
+                <span class="payment-card">
+                  <i class="fas fa-credit-card"></i>
+                  <span class="payment-label">Debit / Credit Card</span>
+                </span>
+              </label>
+            </div>
+            <span class="error-msg" id="paymentError"></span>
+          </div>
+
+          <!-- Order Summary -->
+          <div class="order-summary">
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span id="subtotal">$0.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Shipping</span>
+              <span id="shipping">Free</span>
+            </div>
+            <div class="summary-row total">
+              <span>Total Payable</span>
+              <span id="total">$0.00</span>
+            </div>
+          </div>
+
+          <!-- Submit -->
+          <button type="submit" class="submit-btn" id="submitBtn">
+            <span class="btn-text">Submit Order</span>
+            <i class="fas fa-arrow-right btn-icon"></i>
+          </button>
+
+          <p class="secure-note">
+            <i class="fas fa-shield-alt"></i>
+            Your information is encrypted and never shared.
+          </p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <!-- ============ SUCCESS POPUP ============ -->
+  <div class="popup-overlay" id="successPopup" aria-hidden="true">
+    <div class="popup-card" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+      <button class="popup-close" id="popupClose" aria-label="Close">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <!-- Animated checkmark -->
+      <div class="success-checkmark">
+        <svg class="checkmark-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+          <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none" />
+          <path class="checkmark-check" fill="none" d="M14 27 l8 8 l16 -18" />
+        </svg>
+      </div>
+
+      <h2 class="popup-title" id="popupTitle">ORDER SUCCESSFUL!</h2>
+      <p class="popup-message">Your order has been placed successfully.</p>
+      <p class="popup-thanks">Thank you for shopping with Aura Wear!</p>
+
+      <div class="popup-order-id" id="orderId">Order ID: AW-000000</div>
+
+      <button class="popup-continue-btn" id="popupContinue">
+        <span>Continue Shopping</span>
+        <i class="fas fa-arrow-right"></i>
+      </button>
+    </div>
+  </div>
+
+
+<!-- <form id="orderForm">
+
+    <h2>Customer Details</h2>
+
+    <input type="text"
+           id="customerName"
+           placeholder="Full Name"
+           required>
+
+    <input type="email"
+           id="customerEmail"
+           placeholder="Email Address"
+           required>
+
+    <input type="tel"
+           id="customerPhone"
+           placeholder="Phone Number"
+           pattern="[0-9]{10}"
+           maxlength="10"
+           required>
+
+    <textarea id="customerAddress"
+              placeholder="Delivery Address"
+              required></textarea>
+
+    <button type="submit">
+        PLACE ORDER
+    </button>
+
+</form> -->
+
+<!-- ORDER SUCCESS MESSAGE -->
+
+<!-- SUCCESS POPUP -->
+<div class="popup-overlay" id="successPopup" aria-hidden="true">
+
+    <div class="popup-card">
+
+        <button class="popup-close" id="popupClose">
+            &times;
+        </button>
+
+        <!-- Animated Checkmark -->
+        <div class="success-checkmark">
+            <svg class="checkmark-svg"
+                 xmlns="http://www.w3.org/2000/svg"
+                 viewBox="0 0 52 52">
+
+                <circle class="checkmark-circle"
+                        cx="26" cy="26" r="25"
+                        fill="none"/>
+
+                <path class="checkmark-check"
+                      fill="none"
+                      d="M14 27 l8 8 l16 -18"/>
+            </svg>
+        </div>
+
+        <h2 class="popup-title">
+            ORDER SUCCESSFUL!
+        </h2>
+
+        <p class="popup-message">
+            Your order has been placed successfully.
+        </p>
+
+        <p class="popup-thanks">
+            Thank you for shopping with Aura Wear!
+        </p>
+
+        <div class="popup-order-id" id="orderId">
+            Order ID: AW-000000
+        </div>
+
+        <button class="popup-continue-btn" id="popupContinue">
+            <span>CONTINUE SHOPPING</span>
+            <i class="fas fa-arrow-right"></i>
+        </button>
+
+    </div>
+</div>
+
+<!-- footer -->
+  <div class="pg-footer">
+    <footer class="footer">
+
+        <!-- TOP WAVE -->
+        <svg class="footer-wave-svg"
+             xmlns="http://www.w3.org/2000/svg"
+             viewBox="0 0 1200 100"
+             preserveAspectRatio="none">
+            <path class="footer-wave-path"
+                d="M851.8,100c125,0,288.3-45,348.2-64V0H0v44c3.7-1,7.3-1.9,11-2.9C80.7,22,151.7,10.8,223.5,6.3C276.7,2.9,330,4,383,9.8 c52.2,5.7,103.3,16.2,153.4,32.8C623.9,71.3,726.8,100,851.8,100z">
+            </path>
+        </svg>
+
+        <!-- FOUR COLUMN CONTENT -->
+        <div class="footer-content">
+
+            <div class="footer-content-column footer-about">
+
+    <div class="footer-logo">
+        <a class="footer-logo-link" href="#">
+            <img src="logo2.png" alt="Aura Wear"
+                 width="150" height="100">
+        </a>
+    </div>
+
+    <p class="footer-description">
+        Discover your style with Aura Wear.
+        Explore our exclusive fashion collections
+        designed to bring together comfort,
+        confidence and timeless elegance.
+    </p>
+
+</div>
+            
+
+            <!-- QUICK LINKS -->
+            <div class="footer-content-column footer-links">
+
+                <div class="footer-menu">
+                    <h2 class="footer-menu-name">QUICK LINKS</h2>
+
+                    <ul class="footer-menu-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        
+                        <li><a href="product.html">Products</a></li>
+                        <li><a href="Service.html">Service</a></li>
+                        <li><a href="lookbook.html">Lookbook</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- ADDRESS -->
+            <div class="footer-content-column footer-address">
+
+                <div class="footer-menu">
+                    <h2 class="footer-menu-name">OUR ADDRESS</h2>
+
+                    <ul class="footer-menu-list">
+
+                        <li>
+                            <img src="map ic.png" alt="" height="20px" width="20px">
+                            <span> Chennai, India</span>
+                        </li>
+
+                        <li>
+                            <img src="phone.png" alt="" height="20px" width="20px">
+                            <a href="tel:+919876543210">
+                                +91 98765 43210
+                            </a>
+                        </li>
+
+                        <li>
+                            <img style="margin-right: -7px;" src="email ic.png" alt="" height="30px" width="30px">
+                            <a href="mailto:aurawear@gmail.com">
+                                aurawear06@gmail.com
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- LOCATION -->
+            <div class="footer-content-column footer-location">
+
+                <div class="footer-menu">
+                    <h2 class="footer-menu-name">OUR LOCATION</h2>
+
+                    <p class="footer-location-text">
+                        Visit us and explore your favourite styles.
+                    </p>
+
+                    <div class="footer-map">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Chennai&t=&z=12&ie=UTF8&iwloc=&output=embed"
+                            loading="lazy"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- SOCIAL ICONS ABOVE COPYRIGHT -->
+        <div class="footer-social-area">
+
+            <div class="footer-social-links">
+
+                <svg class="footer-social-amoeba-svg"
+                     xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 236 54">
+
+                    <path class="footer-social-amoeba-path"
+                        d="M223.06,43.32c-.77-7.2,1.87-28.47-20-32.53C187.78,8,180.41,18,178.32,20.7s-5.63,10.1-4.07,16.7-.13,15.23-4.06,15.91-8.75-2.9-6.89-7S167.41,36,167.15,33a18.93,18.93,0,0,0-2.64-8.53c-3.44-5.5-8-11.19-19.12-11.19a21.64,21.64,0,0,0-18.31,9.18c-2.08,2.7-5.66,9.6-4.07,16.69s.64,14.32-6.11,13.9S108.35,46.5,112,36.54s-1.89-21.24-4-23.94S96.34,0,85.23,0,57.46,8.84,56.49,24.56s6.92,20.79,7,24.59c.07,2.75-6.43,4.16-12.92,2.38s-4-10.75-3.46-12.38c1.85-6.6-2-14-4.08-16.69a21.62,21.62,0,0,0-18.3-9.18C13.62,13.28,9.06,19,5.62,24.47A18.81,18.81,0,0,0,3,33a21.85,21.85,0,0,0,1.58,9.08A16.58,16.58,0,0,1,5.64,47,6.75,6.75,0,0,1,0,54H236C235.47,54,223.83,50.52,223.06,43.32Z">
+                    </path>
+                </svg>
+
+                 <a  class="footer-social-link footer-instagram"  href="https://wa.me/919876543210" target="_blank" class="whatsapp-icon">
+    <img  style="margin-right: 35px; margin-top: 12px;"  src="fi1.png" alt="">
+</a>
+
+                <a class="footer-social-link footer-facebook"
+                   href="#" aria-label="Facebook">
+                    <img style="margin-right: 15px; margin-top: 15px;" src="fi2.png" alt="">
+                </a>
+
+                <a class="footer-social-link footer-pinterest"
+                   href="#" aria-label="Pinterest">
+                    <img style="margin-top: 20px;" src="fi3.png" alt="">
+                </a>
+
+                <a class="footer-social-link footer-youtube"
+                   href="#" aria-label="YouTube">
+                    <img style="margin-top: 20px; margin-left: 10px;" src="fi4.png" alt="">
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="footer-copyright">
+            <div class="footer-copyright-wrapper">
+                <p class="footer-copyright-text">
+                     ©  All Rights Reserved by Aura Wear 2026.
+                </p>
+            </div>
+        </div>
+
+    </footer>
+</div>
+
+ 
+
+  <!-- Checkout JavaScript -->
+  <!-- <script src="checkout.js"></script> -->
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="cart.js"></script>
+</body>
+</html>
