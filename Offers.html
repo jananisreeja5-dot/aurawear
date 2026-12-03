@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <script src="project.js" defer></script>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
+</head>
+<body>
+   <!-- nav -->
+
+
+<nav style="background-color: black" class="navbar navbar-expand-sm bg-1 fg-2">
+    <div class="container-fluid">
+
+        <img src="logo2.png" alt="" width="150px" height="100px">
+
+        <!-- MOBILE TOGGLE -->
+        <button class="mobile-toggle" onclick="toggleAuraMenu()">
+            ☰
+        </button>
+
+        <div class="nav1" id="auraMobileMenu">
+
+            <ul class="navbar-nav janu">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="About.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="Product.html">Products</a></li>
+                <li class="nav-item"><a class="nav-link" href="Service.html">Service</a></li>
+                <li class="nav-item"><a class="nav-link" href="Lookbook.html">Lookbook</a></li>
+                <li class="nav-item"><a class="nav-link" href="Offers.html">Offers</a></li>
+                <li class="nav-item"><a class="nav-link" href="Contact.html">Contact Us</a></li>
+            </ul>
+
+            <!-- MOBILE SHOP BUTTON INSIDE MENU
+            <button type="button"
+                class="shop-btn mobile-shop-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#auraPopup">
+                SHOP NOW
+            </button> -->
+           <!-- MOBILE SHOP BUTTON INSIDE MENU -->
+            <button type="button"
+                class="shop-btn mobile-shop-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#auraPopup">
+                SHOP NOW
+            </button>
+
+        </div>
+
+        <!-- DESKTOP SHOP BUTTON
+        <button type="button" class="shop-btn desktop-shop-btn"
+                data-bs-toggle="modal"
+                data-bs-target="#auraPopup">
+            SHOP NOW
+        </button> -->
+        <!-- DESKTOP SHOP BUTTON -->
+<button type="button"
+        class="shop-btn desktop-shop-btn"
+        data-bs-toggle="modal"
+        data-bs-target="#auraPopup">
+    SHOP NOW
+</button>
+    </div>
+</nav>
+
+<!-- popup -->
+
+<!-- AURA WEAR POPUP -->
+
+<div class="modal fade aura-modal"
+     id="auraPopup"
+     tabindex="-1"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content aura-modal-content">
+
+            <!-- HEADER -->
+
+            <div class="modal-header aura-modal-header">
+
+                <div>
+                    <span class="aura-popup-label">
+                        AURA WEAR / GET IN TOUCH
+                    <!-- </span> <button style="margin-left: 120px;"  type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close">
+    </button> --><button type="button"
+        class="aura-popup-close"
+        data-bs-dismiss="modal"
+        aria-label="Close">
+    &times;
+</button>
+
+                    <h2 class="aura-popup-title">
+                        Let's Get <span>Started.</span>
+                    </h2>
+
+                    <!-- <p class="aura-popup-description">
+                        Share your details and explore your perfect style with us.
+                    </p> -->
+                </div>
+
+              
+            </div>
+
+
+            <!-- FORM BODY -->
+
+            <div class="modal-body aura-modal-body">
+
+                <form action="#" method="post">
+
+                    <div class="aura-form-group">
+
+                        <label for="auraName">Name</label>
+
+                        <input type="text"
+                               id="auraName"
+                               name="name"
+                               placeholder="Enter your name"
+                               required>
+
+                    </div>
+
+
+                    <div class="aura-form-group">
+
+                        <label for="auraEmail">Email</label>
+
+                        <input type="email"
+                               id="auraEmail"
+                               name="email"
+                               placeholder="Enter your email"
+                               required>
+
+                    </div>
+
+
+                    <div class="aura-form-group">
+
+                        <label for="auraPhone">Phone</label>
+
+                        <input type="tel"
+                               id="auraPhone"
+                               name="phone"
+                               placeholder="Enter your phone number"
+                               pattern="[0-9]{10}"
+                               maxlength="10"
+                               required>
+
+                    </div>
+
+
+                    <div class="aura-form-group">
+
+                        <label for="auraMessage">Message</label>
+
+                        <textarea id="auraMessage"
+                                  name="message"
+                                  rows="3"
+                                  placeholder="Write your message..."
+                                  required></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="aura-submit-btn">
+                        SUBMIT DETAILS <span>→</span>
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- FOOTER -->
+
+            <div class="aura-modal-footer">
+
+                THANK YOU FOR CHOOSING AURA WEAR
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- bread -->
+ <section class="breadcrump-section">
+
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+
+            <li class="breadcrumb-item">
+                <a href="index.html">Home</a>
+            </li>
+
+            <li class="breadcrumb-divider">&gt;</li>
+
+            <li class="breadcrumb-item active">
+                Offers
+            </li>
+
+        </ol>
+    </nav>
+
+</section>
+<!-- offer -->
+ 
+   
+
+<section class="aw-offer-section">
+
+  <div class="aw-offer-heading">
+    <span>EXCLUSIVE OFFERS</span>
+    <h2>Style More. Spend Less.</h2>
+  </div>
+
+  <div class="aw-carousel">
+
+    <div class="aw-carousel-nav">
+      <button type="button" id="awPrev" aria-label="Previous slide">
+        &#8592;
+      </button>
+      <button type="button" id="awNext" aria-label="Next slide">
+        &#8594;
+      </button>
+    </div>
+
+    <!-- SLIDE 1 -->
+    <div class="aw-slide active">
+
+      <div class="aw-slide-content">
+        <span class="aw-small-title">AURA WEAR EXCLUSIVE</span>
+
+        <h2>New Season.<br>New Style.</h2>
+
+        <p>
+          Discover your next favourite look.
+          Explore our latest collection and
+          redefine your everyday style.
+        </p>
+
+        <div class="aw-offer">
+          <strong>20% OFF</strong>
+          <span>ON YOUR FIRST ORDER</span>
+        </div>
+
+        <a href="Product.html">SHOP NOW ↗</a>
+      </div>
+
+      <img class="aw-slide-image aw-image-1" src="off1.png" alt="">
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="aw-slide">
+
+      <div class="aw-slide-content">
+        <span class="aw-small-title">WOMEN'S COLLECTION</span>
+
+        <h2>Elegance In<br>Every Detail.</h2>
+
+        <p>
+          From everyday essentials to statement
+          pieces, find styles that make you feel
+          effortlessly beautiful.
+        </p>
+
+        <div class="aw-offer">
+          <strong>30% OFF</strong>
+          <span>ON WOMEN'S COLLECTION</span>
+        </div>
+
+        <a href="collection.html">EXPLORE NOW ↗</a>
+      </div>
+
+      <img class="aw-slide-image aw-image-2" src="off2.png" alt="">
+    </div>
+
+    <!-- SLIDE 3 -->
+    <div class="aw-slide">
+
+      <div class="aw-slide-content">
+        <span class="aw-small-title">MEN'S COLLECTION</span>
+
+        <h2>Own Your<br>Everyday Look.</h2>
+
+        <p>
+          Upgrade your wardrobe with timeless
+          essentials and modern styles made
+          for every occasion.
+        </p>
+
+        <div class="aw-offer">
+          <strong>25% OFF</strong>
+          <span>ON SELECTED STYLES</span>
+        </div>
+
+        <a href="Product.html">SHOP MEN ↗</a>
+      </div>
+
+      <img class="aw-slide-image aw-image-3" src="off3.png" alt="">
+    </div>
+
+    <!-- SLIDE 4 -->
+    <div class="aw-slide">
+
+      <div class="aw-slide-content">
+        <span class="aw-small-title">LITTLE STARS COLLECTION</span>
+
+        <h2>Little Looks.<br>Big Smiles.</h2>
+
+        <p>
+          Cute, comfy and stylish outfits
+          for your little ones. Make every
+          moment more special.
+        </p>
+
+        <div class="aw-offer">
+          <strong>15% OFF</strong>
+          <span>ON KIDS COLLECTION</span>
+        </div>
+
+        <a href="Lookbook.html">DISCOVER MORE ↗</a>
+      </div>
+
+      <img class="aw-slide-image aw-image-4" src="off4.png" alt="">
+    </div>
+
+    <!-- SLIDE 5 -->
+    <div class="aw-slide">
+
+      <div class="aw-slide-content">
+        <span class="aw-small-title">LIMITED TIME OFFER</span>
+
+        <h2>Your Style.<br>Your Statement.</h2>
+
+        <p>
+          Don't miss out on your favourite
+          fashion picks. Shop now and make
+          every outfit count.
+        </p>
+
+        <div class="aw-offer">
+          <strong>UP TO 50%</strong>
+          <span>OFF ON SELECTED ITEMS</span>
+        </div>
+
+        <a href="collection.html">GRAB THE DEAL ↗</a>
+      </div>
+
+      <img class="aw-slide-image aw-image-5" src="off5.png" alt="">
+    </div>
+
+    <div class="aw-slide-count">
+      <span id="awCurrent">01</span>
+      <span class="aw-count-line"></span>
+      <span>05</span>
+    </div>
+
+  </div>
+</section>
+<!-- discount -->
+ 
+<!-- AURA WEAR SPECIAL OFFERS SECTION -->
+
+<section class="aura-swing-offer-section">
+
+    <!-- SECTION HEADING -->
+
+    <div class="aura-swing-heading">
+
+        <span>AURA WEAR / EXCLUSIVE DEALS</span>
+
+        <h2>Offers That <span>Move You</span></h2>
+
+        <p>Discover your favourite styles at irresistible prices.</p>
+
+    </div>
+
+
+    <!-- FOUR OFFER CARDS -->
+
+    <div class="aura-swing-card-container">
+
+        <!-- CARD 1 -->
+
+        <div class="aura-swing-card aura-swing-first">
+
+            <div class="aura-swing-string"></div>
+            <div class="aura-swing-pin"></div>
+
+            <div class="aura-swing-content">
+
+                <span class="aura-swing-label">SPECIAL OFFER</span>
+
+                <h3>50% <small>OFF</small></h3>
+
+                <div class="aura-swing-line"></div>
+
+                <p>Women's Collection</p>
+
+                <span class="aura-swing-bottom">LIMITED TIME DEAL</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 2 -->
+
+        <div class="aura-swing-card aura-swing-second">
+
+            <div class="aura-swing-string"></div>
+            <div class="aura-swing-pin"></div>
+
+            <div class="aura-swing-content">
+
+                <span class="aura-swing-label">SPECIAL OFFER</span>
+
+                <h3>40% <small>OFF</small></h3>
+
+                <div class="aura-swing-line"></div>
+
+                <p>Men's Collection</p>
+
+                <span class="aura-swing-bottom">LIMITED TIME DEAL</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 3 -->
+
+        <div class="aura-swing-card aura-swing-third">
+
+            <div class="aura-swing-string"></div>
+            <div class="aura-swing-pin"></div>
+
+            <div class="aura-swing-content">
+
+                <span class="aura-swing-label">SPECIAL OFFER</span>
+
+                <h3>30% <small>OFF</small></h3>
+
+                <div class="aura-swing-line"></div>
+
+                <p>Kids Collection</p>
+
+                <span class="aura-swing-bottom">LIMITED TIME DEAL</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- CARD 4 -->
+
+        <div class="aura-swing-card aura-swing-fourth">
+
+            <div class="aura-swing-string"></div>
+            <div class="aura-swing-pin"></div>
+
+            <div class="aura-swing-content">
+
+                <span class="aura-swing-label">SPECIAL OFFER</span>
+
+                <h3>20% <small>OFF</small></h3>
+
+                <div class="aura-swing-line"></div>
+
+                <p>New Arrivals</p>
+
+                <span class="aura-swing-bottom">LIMITED TIME DEAL</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- feedback -->
+ 
+<!-- AURA WEAR FEEDBACK FORM -->
+
+<section class="aura-feedback-section">
+
+    <div class="aura-feedback-container">
+
+        <!-- Heading -->
+        <div class="aura-feedback-heading">
+            <span>AURA WEAR / YOUR VOICE MATTERS</span>
+            <h2>How Was Your Shopping Experience?</h2>
+            <p>Your feedback helps us make every Aura Wear moment better.</p>
+        </div>
+
+        <!-- Feedback Card -->
+        <div class="aura-feedback-card">
+
+            <!-- Progress -->
+            <div class="aura-feedback-progress">
+                <div class="aura-feedback-progress-line">
+                    <div class="aura-feedback-progress-fill" id="auraProgress"></div>
+                </div>
+                <div class="aura-feedback-progress-text">
+                    <span id="auraStepCount">STEP 01 / 03</span>
+                    <span id="auraStepName">Product Quality</span>
+                </div>
+            </div>
+
+            <!-- STEP 1 -->
+            <div class="aura-feedback-step active" id="aura-step-product">
+
+                <span class="aura-feedback-number">01</span>
+                <h3>Product Quality</h3>
+                <p>How do you feel about the quality of your purchase?</p>
+
+                <div class="aura-feedback-options" data-category="Product Quality">
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="product-rating" value="Not Satisfied">
+                        <span class="aura-feedback-emoji"><img src="emoji1.png" alt=""></span>
+                        <span class="aura-feedback-text">Not Satisfied</span>
+                    </label>
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="product-rating" value="It's Okay 😐">
+                        <span class="aura-feedback-emoji"><img src="emoji2.png" alt=""></span>
+                        <span class="aura-feedback-text">It's Okay</span>
+                    </label>
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="product-rating" value="Good 🙂">
+                        <span class="aura-feedback-emoji"><img src="emoji3.png" alt=""></span>
+                        <span class="aura-feedback-text">Good</span>
+                    </label>
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="product-rating" value="Very Good 😀">
+                        <span class="aura-feedback-emoji"><img src="emoji4.png" alt=""></span>
+                        <span class="aura-feedback-text">Very Good</span>
+                    </label>
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="product-rating" value="Loved It 😍">
+                        <span class="aura-feedback-emoji"><img src="emoji5.png" alt=""></span>
+                        <span class="aura-feedback-text">Loved It</span>
+                    </label>
+
+                </div>
+
+                <p class="aura-feedback-error">Please select your rating to continue.</p>
+
+                <div class="aura-feedback-navigation">
+                    <button type="button" class="aura-feedback-btn aura-feedback-next"
+                        data-next="aura-step-delivery">
+                        Next <span></span>
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- STEP 2 -->
+            <div class="aura-feedback-step" id="aura-step-delivery">
+
+                <span class="aura-feedback-number">02</span>
+                <h3>Delivery Experience</h3>
+                <p>How was your delivery experience with Aura Wear?</p>
+
+                <div class="aura-feedback-options" data-category="Delivery Experience">
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="delivery-rating" value="Not Satisfied 😞">
+                        <span class="aura-feedback-emoji"><img src="emoji1.png" alt=""></span>
+                        <span class="aura-feedback-text">Not Satisfied</span>
+                    </label>
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="delivery-rating" value="It's Okay 😐">
+                        <span class="aura-feedback-emoji"><img src="emoji2.png" alt=""></span>
+                        <span class="aura-feedback-text">It's Okay</span>
+                    </label>
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="delivery-rating" value="Good 🙂">
+                        <span class="aura-feedback-emoji"><img src="emoji3.png" alt=""></span>
+                        <span class="aura-feedback-text">Good</span>
+                    </label>
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="delivery-rating" value="Very Good 😀">
+                        <span class="aura-feedback-emoji"><img src="emoji4.png" alt=""></span>
+                        <span class="aura-feedback-text">Very Good</span>
+                    </label>
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="delivery-rating" value="Loved It 😍">
+                        <span class="aura-feedback-emoji"><img src="emoji5.png" alt=""></span>
+                        <span class="aura-feedback-text">Loved It</span>
+                    </label>
+
+                </div>
+
+                <p class="aura-feedback-error">Please select your rating to continue.</p>
+
+                <div class="aura-feedback-navigation">
+                    <button type="button" class="aura-feedback-btn aura-feedback-back">
+                         Back
+                    </button>
+
+                    <button type="button" class="aura-feedback-btn aura-feedback-next"
+                        data-next="aura-step-experience">
+                        Next <span></span>
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- STEP 3 -->
+            <div class="aura-feedback-step" id="aura-step-experience">
+
+                <span class="aura-feedback-number">03</span>
+                <h3>Overall Experience</h3>
+                <p>How was your overall shopping experience with Aura Wear?</p>
+
+                <div class="aura-feedback-options" data-category="Overall Experience">
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="overall-rating" value="Not Satisfied 😞">
+                        <span class="aura-feedback-emoji"><img src="emoji1.png" alt=""></span>
+                        <span class="aura-feedback-text">Not Satisfied</span>
+                    </label>
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="overall-rating" value="It's Okay 😐">
+                        <span class="aura-feedback-emoji"><img src="emoji2.png" alt=""></span>
+                        <span class="aura-feedback-text">It's Okay</span>
+                    </label>
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="overall-rating" value="Good 🙂">
+                        <span class="aura-feedback-emoji"><img src="emoji3.png" alt=""></span>
+                        <span class="aura-feedback-text">Good</span>
+                    </label>
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="overall-rating" value="Very Good 😀">
+                        <span class="aura-feedback-emoji"><img src="emoji4.png" alt=""></span>
+                        <span class="aura-feedback-text">Very Good</span>
+                    </label>
+
+                    <label class="aura-feedback-option">
+                        <input type="radio" name="overall-rating" value="Loved It 😍">
+                        <span class="aura-feedback-emoji"><img src="emoji5.png" alt=""></span>
+                        <span class="aura-feedback-text">Loved It</span>
+                    </label>
+
+                </div>
+
+                <p class="aura-feedback-error">Please select your rating to submit.</p>
+
+                <div class="aura-feedback-navigation">
+                    <button type="button" class="aura-feedback-btn aura-feedback-back">
+                         Back
+                    </button>
+
+                    <button type="button" class="aura-feedback-btn aura-feedback-submit">
+                        Submit Feedback 
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- SUCCESS SUMMARY -->
+            <div class="aura-feedback-step aura-feedback-success" id="aura-step-summary">
+
+               <img src="tk icon.png" alt="">
+                <h3>Thank You!</h3>
+                <p>Your feedback means a lot to Aura Wear.</p>
+
+                <div class="aura-feedback-summary">
+
+                    <div>
+                        <span>Product Quality</span>
+                        <strong id="aura-summary-product"></strong>
+                    </div>
+
+                    <div>
+                        <span>Delivery Experience</span>
+                        <strong id="aura-summary-delivery"></strong>
+                    </div>
+
+                    <div>
+                        <span>Overall Experience</span>
+                        <strong id="aura-summary-overall"></strong>
+                    </div>
+
+                </div>
+
+                <button type="button" class="aura-feedback-btn aura-feedback-again">
+                    Rate Again <img  src="ty icon.png" alt="">
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- footer -->
+  <div class="pg-footer">
+    <footer class="footer">
+
+        <!-- TOP WAVE -->
+        <svg class="footer-wave-svg"
+             xmlns="http://www.w3.org/2000/svg"
+             viewBox="0 0 1200 100"
+             preserveAspectRatio="none">
+            <path class="footer-wave-path"
+                d="M851.8,100c125,0,288.3-45,348.2-64V0H0v44c3.7-1,7.3-1.9,11-2.9C80.7,22,151.7,10.8,223.5,6.3C276.7,2.9,330,4,383,9.8 c52.2,5.7,103.3,16.2,153.4,32.8C623.9,71.3,726.8,100,851.8,100z">
+            </path>
+        </svg>
+
+        <!-- FOUR COLUMN CONTENT -->
+        <div class="footer-content">
+
+            <div class="footer-content-column footer-about">
+
+    <div class="footer-logo">
+        <a class="footer-logo-link" href="#">
+            <img src="logo2.png" alt="Aura Wear"
+                 width="150" height="100">
+        </a>
+    </div>
+
+    <p class="footer-description">
+        Discover your style with Aura Wear.
+        Explore our exclusive fashion collections
+        designed to bring together comfort,
+        confidence and timeless elegance.
+    </p>
+
+</div>
+            
+
+            <!-- QUICK LINKS -->
+            <div class="footer-content-column footer-links">
+
+                <div class="footer-menu">
+                    <h2 class="footer-menu-name">QUICK LINKS</h2>
+
+                    <ul class="footer-menu-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                       
+                        <li><a href="product.html">Products</a></li>
+                        <li><a href="Service.html">Service</a></li>
+                        <li><a href="lookbook.html">Lookbook</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- ADDRESS -->
+            <div class="footer-content-column footer-address">
+
+                <div class="footer-menu">
+                    <h2 class="footer-menu-name">OUR ADDRESS</h2>
+
+                    <ul class="footer-menu-list">
+
+                        <li>
+                            <img src="map ic.png" alt="" height="20px" width="20px">
+                            <span> Chennai, India</span>
+                        </li>
+
+                        <li>
+                            <img src="phone.png" alt="" height="20px" width="20px">
+                            <a href="tel:+919876543210">
+                                +91 98765 43210
+                            </a>
+                        </li>
+
+                        <li>
+                            <img style="margin-right: -7px;" src="email ic.png" alt="" height="30px" width="30px">
+                            <a href="mailto:aurawear@gmail.com">
+                                aurawear06@gmail.com
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- LOCATION -->
+            <div class="footer-content-column footer-location">
+
+                <div class="footer-menu">
+                    <h2 class="footer-menu-name">OUR LOCATION</h2>
+
+                    <p class="footer-location-text">
+                        Visit us and explore your favourite styles.
+                    </p>
+
+                    <div class="footer-map">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Chennai&t=&z=12&ie=UTF8&iwloc=&output=embed"
+                            loading="lazy"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- SOCIAL ICONS ABOVE COPYRIGHT -->
+        <div class="footer-social-area">
+
+            <div class="footer-social-links">
+
+                <svg class="footer-social-amoeba-svg"
+                     xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 236 54">
+
+                    <path class="footer-social-amoeba-path"
+                        d="M223.06,43.32c-.77-7.2,1.87-28.47-20-32.53C187.78,8,180.41,18,178.32,20.7s-5.63,10.1-4.07,16.7-.13,15.23-4.06,15.91-8.75-2.9-6.89-7S167.41,36,167.15,33a18.93,18.93,0,0,0-2.64-8.53c-3.44-5.5-8-11.19-19.12-11.19a21.64,21.64,0,0,0-18.31,9.18c-2.08,2.7-5.66,9.6-4.07,16.69s.64,14.32-6.11,13.9S108.35,46.5,112,36.54s-1.89-21.24-4-23.94S96.34,0,85.23,0,57.46,8.84,56.49,24.56s6.92,20.79,7,24.59c.07,2.75-6.43,4.16-12.92,2.38s-4-10.75-3.46-12.38c1.85-6.6-2-14-4.08-16.69a21.62,21.62,0,0,0-18.3-9.18C13.62,13.28,9.06,19,5.62,24.47A18.81,18.81,0,0,0,3,33a21.85,21.85,0,0,0,1.58,9.08A16.58,16.58,0,0,1,5.64,47,6.75,6.75,0,0,1,0,54H236C235.47,54,223.83,50.52,223.06,43.32Z">
+                    </path>
+                </svg>
+
+                 <a  class="footer-social-link footer-instagram"  href="https://wa.me/919876543210" target="_blank" class="whatsapp-icon">
+    <img  style="margin-right: 35px; margin-top: 12px;"  src="fi1.png" alt="">
+</a>
+
+                <a class="footer-social-link footer-facebook"
+                   href="#" aria-label="Facebook">
+                    <img style="margin-right: 15px; margin-top: 15px;" src="fi2.png" alt="">
+                </a>
+
+                <a class="footer-social-link footer-pinterest"
+                   href="#" aria-label="Pinterest">
+                    <img style="margin-top: 20px;" src="fi3.png" alt="">
+                </a>
+
+                <a class="footer-social-link footer-youtube"
+                   href="#" aria-label="YouTube">
+                    <img style="margin-top: 20px; margin-left: 10px;" src="fi4.png" alt="">
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="footer-copyright">
+            <div class="footer-copyright-wrapper">
+                <p class="footer-copyright-text">
+                     ©  All Rights Reserved by Aura Wear 2026.
+                </p>
+            </div>
+        </div>
+
+    </footer>
+</div>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
